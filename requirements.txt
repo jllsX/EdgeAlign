@@ -1,0 +1,36 @@
+pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+
+pip install tensorboard
+pip install ftfy
+
+pip install imageio==2.22.4
+pip install joblib==1.2.0
+pip install lxml==4.9.2
+pip install matplotlib==3.6.2
+
+# mmcv==2.1.0 # 2.0.0
+pip install -U openmim
+mim install mmengine
+mim install "mmcv==2.1.0"
+
+pip install mmsegmentation==1.0.0
+pip install numpy==1.23.5
+
+# omegaconf==2.0.6
+pip install pip==23.2.1
+pip install omegaconf==2.0.6
+pip install --upgrade pip
+
+pip install opencv_python==4.6.0.66
+pip install Pillow==9.3.0
+
+# pydensecrf==1.0rc2
+pip install git+https://github.com/lucasb-eyer/pydensecrf.git
+
+pip install regex==2023.3.23
+pip install scikit_learn==1.2.0
+pip install setuptools==58.0.4 
+pip install timm==0.6.12
+pip install tqdm==4.62.3 
+pip install ttach==0.0.3
+
